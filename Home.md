@@ -71,7 +71,7 @@ RDPQuest (Rogue de Prompt) é um RPG de terminal em C, com foco em batalhas por 
 ## 💾 Sistema de Save
 
 - Os dados são salvos em:
-  - `RDPQuest_Files/rdp/game/saves/`
+  - `RDPQuest/game/saves/`
 - Informações salvas:
   - Nome do personagem
   - Classe
