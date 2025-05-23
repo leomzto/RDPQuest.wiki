@@ -10,8 +10,9 @@ RDPQuest (Rogue de Prompt) é um RPG de terminal em C, com foco em batalhas por 
 - **Interface:** Terminal (CLI)
 - **Linguagem:** C
 - **Plataformas:** Windows
-- **Instalação:** `Arquivos de Programas (x86)/RDPQuest_Files`
-- **Executável:** `RDPQuest_Files/rdp/game/rdpquest.exe`
+- **Instalação:** `Arquivos de Programas (x86)/RDPQuest/`
+- **Executável:** `RDPQuest/game/RDPQuest.exe`
+- **Saves:** `RDPQuest/game/saves/`
 
 ---
 
